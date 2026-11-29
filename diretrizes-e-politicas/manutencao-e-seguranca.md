@@ -131,6 +131,6 @@ Para entender o que é responsabilidade da Prisma Telecom e o que é responsabil
 
 [AnteriorAviso de Privacidade](/diretrizes-e-politicas/aviso-de-privacidade)[PróximoAPI Oficial WABA](/api-oficial-waba)
 
-Atualizado há 4 meses
+Atualizado há 5 meses
 
 Isto foi útil?

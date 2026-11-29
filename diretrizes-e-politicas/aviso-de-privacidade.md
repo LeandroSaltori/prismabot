@@ -595,6 +595,6 @@ A versão vigente está sempre disponível em .
 
 [AnteriorTermos e Condições Gerais de Uso e Licenciamento](/diretrizes-e-politicas/termos-e-condicoes-gerais-de-uso-e-licenciamento)[PróximoManutenção e Segurança](/diretrizes-e-politicas/manutencao-e-seguranca)
 
-Atualizado há 1 mês
+Atualizado há 2 meses
 
 Isto foi útil?

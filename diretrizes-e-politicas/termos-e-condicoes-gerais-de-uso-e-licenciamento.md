@@ -1,24 +1,25 @@
-Copiar
-
-Nesta página
-
-1. [Diretrizes e Políticas](/diretrizes-e-politicas)
-
 # Termos e Condições Gerais de Uso e Licenciamento
 
-Contrato de uso do Prismabot: licenciamento gerenciado em nuvem, planos, requisitos técnicos, suporte, App Tech Provider da Meta e responsabilidades do Cliente.
+Copiar página
+
+**Copiar como Markdown**Para colar no seu assistente de IA**Ver como Markdown**A versão em texto que as IAs leem**Abrir no ChatGPT**Fazer perguntas sobre esta página**Abrir no Claude**Fazer perguntas sobre esta página
+
+* Para Superadmin
+* Atualizado em 29/10/2026
 
 **Data de disponibilização: 22/05/2024**
 
 **Última atualização: 29/10/2026**
 
-Estes Termos e Condições de Uso ("Termos") regulam a relação comercial e o licenciamento de uso entre a empresa **BIANCA SANT ANA PEREIRA & CIA LTDA**, pessoa jurídica de direito privado, inscrita no CNPJ sob o nº 35.617.749/0001-67, doravante denominada **"Prisma Telecom"**, **"Prismabot"** ou **"LICENCIANTE"**, e a pessoa física ou jurídica que adquire a licença, doravante denominada **"CLIENTE"** ou **"LICENCIADO"**.
+Estes Termos e Condições de Uso (“Termos”) regulam a relação comercial e o licenciamento de uso entre a empresa **BIANCA SANT ANA PEREIRA & CIA LTDA**, pessoa jurídica de direito privado, inscrita no CNPJ sob o nº 35.617.749/0001-67, doravante denominada **“Prisma Telecom”**, **“Prismabot”** ou **“LICENCIANTE”**, e a pessoa física ou jurídica que adquire a licença, doravante denominada **“CLIENTE”** ou **“LICENCIADO”**.
 
-O objeto deste instrumento é o regramento da utilização do software de gestão e automação de atendimentos denominado **"SISTEMA Prismabot"**, fornecido na modalidade auto-hospedada (*gerenciado em nuvem*).
+O objeto deste instrumento é o regramento da utilização do software de gestão e automação de atendimentos denominado **“SISTEMA Prismabot”**, fornecido na modalidade auto-hospedada (*gerenciado em nuvem*).
 
 **AO CONTRATAR E UTILIZAR O SISTEMA Prismabot, O CLIENTE DECLARA TER LIDO, COMPREENDIDO E ACEITO INTEGRALMENTE ESTES TERMOS.**
 
 ### QUAIS AS INFORMAÇÕES QUE VOCÊ ENCONTRARÁ NESTES TERMOS
+
+[Seção intitulada “QUAIS AS INFORMAÇÕES QUE VOCÊ ENCONTRARÁ NESTES TERMOS”](#quais-as-informacoes-que-voce-encontrara-nestes-termos)
 
 [1. CONCEITOS IMPORTANTES](/diretrizes-e-politicas/termos-e-condicoes-gerais-de-uso-e-licenciamento#id-1.-conceitos-importantes)
 
@@ -48,6 +49,8 @@ O objeto deste instrumento é o regramento da utilização do software de gestã
 
 ### 1. CONCEITOS IMPORTANTES
 
+[Seção intitulada “1. CONCEITOS IMPORTANTES”](#id-1.-conceitos-importantes)
+
 Para facilitar a leitura e interpretação deste documento, adotamos as seguintes definições:
 
 * **Cliente (ou Licenciado):** Pessoa física ou jurídica que adquire a Licença de Uso do Software Prismabot, responsável pelo pagamento, pela contratação da infraestrutura (servidor em nuvem) e pela gestão dos Usuários e Clientes Finais (Tenants).
@@ -66,6 +69,8 @@ Para facilitar a leitura e interpretação deste documento, adotamos as seguinte
 
 ### 2. NATUREZA E EFICÁCIA DOS TERMOS
 
+[Seção intitulada “2. NATUREZA E EFICÁCIA DOS TERMOS”](#id-2.-natureza-e-eficacia-dos-termos)
+
 **2.1.** Ao adquirir a Licença de Uso, o Cliente concorda integralmente com estes Termos. A aceitação destas regras é condição indispensável para a liberação do acesso, instalação e utilização do Sistema Prismabot.
 
 **2.2.** A realização do pagamento ou o simples início da utilização do Sistema Prismabot implica, para todos os fins de direito, na aceitação plena, inequívoca e irrevogável de todas as condições estabelecidas nestes Termos e suas futuras atualizações.
@@ -77,6 +82,8 @@ Para facilitar a leitura e interpretação deste documento, adotamos as seguinte
 **2.5.** A Prismabot poderá alterar estes Termos na forma do capítulo 11. O uso continuado do sistema após a entrada em vigor das alterações confirma a aceitação dos novos Termos.
 
 ### 3. REQUISITOS TÉCNICOS E CONDIÇÕES DE OPERAÇÃO
+
+[Seção intitulada “3. REQUISITOS TÉCNICOS E CONDIÇÕES DE OPERAÇÃO”](#id-3.-requisitos-tecnicos-e-condicoes-de-operacao)
 
 Para garantir a performance, segurança e estabilidade do Sistema Prismabot, o Cliente deve observar rigorosamente os seguintes requisitos técnicos.
 
@@ -94,7 +101,7 @@ Para garantir a performance, segurança e estabilidade do Sistema Prismabot, o C
 * **Sistema Operacional:** Ubuntu 20.04, 22.04 ou 24.04 LTS (limpo, sem painel).
 * **Armazenamento:** SSD ou NVMe a partir de 200GB.
 
-**3.3. Documentação Técnica:** Os requisitos detalhados e atualizados constam no link oficial: .
+**3.3. Documentação Técnica:** Os requisitos detalhados e atualizados constam no link oficial: [https://prismatelecomservicos.com/
 
 **3.4. Versão Suportada:** A versão suportada para conexão com a Plataforma WhatsApp é:
 
@@ -118,6 +125,8 @@ Para garantir a performance, segurança e estabilidade do Sistema Prismabot, o C
 
 ### 4. DELIMITAÇÃO DE RESPONSABILIDADES E RELAÇÃO COM TERCEIROS
 
+[Seção intitulada “4. DELIMITAÇÃO DE RESPONSABILIDADES E RELAÇÃO COM TERCEIROS”](#id-4.-delimitacao-de-responsabilidades-e-relacao-com-terceiros)
+
 **4.1.** Estes Termos disciplinam exclusivamente a relação comercial entre a Prismabot e o Cliente (Licenciado).
 
 **4.2. Responsabilidade sobre Equipe:** O Cliente é o único responsável pela seleção, contratação, remuneração e gestão de seus funcionários (Usuários/Atendentes) que utilizam a plataforma, isentando a Prismabot de qualquer vínculo trabalhista ou solidariedade.
@@ -128,6 +137,8 @@ Para garantir a performance, segurança e estabilidade do Sistema Prismabot, o C
 * **4.3.2.** O Cliente é o único responsável pelo suporte, cobrança e cumprimento legal perante seus próprios clientes. Qualquer disputa judicial iniciada por um Tenant deverá ser assumida integralmente pelo Cliente.
 
 ### 5. OBJETO E LICENÇA DE USO
+
+[Seção intitulada “5. OBJETO E LICENÇA DE USO”](#id-5.-objeto-e-licenca-de-uso)
 
 **5.1. Objeto:** O contrato concede ao Cliente uma Licença de Uso de Software (Direito de Uso), não exclusiva, intransferível e temporária, do Sistema Prismabot, para instalação em servidor (servidor em nuvem) do Cliente.
 
@@ -148,11 +159,9 @@ Para garantir a performance, segurança e estabilidade do Sistema Prismabot, o C
 
 * **5.5.1. Estado do Servidor:** A servidor em nuvem deve ser entregue **formatada (instalação limpa)**, contendo apenas o Sistema Operacional instalado, sem painéis de gestão (como cPanel, Plesk, CyberPanel) e sem outros serviços rodando (Apache, Nginx ou bancos de dados pré-instalados), para evitar conflitos de porta.
 * **5.5.2. Especificações Obrigatórias:**
-
   + **Sistema Operacional:** Ubuntu Server nas versões 20.04, 22.04 ou 24.04 LTS.
   + **Hardware:** Mínimo de 16GB de memória RAM.
 * **5.5.3. Dados para Execução:** O Cliente deverá fornecer previamente à equipe técnica:
-
   + I. IP da servidor em nuvem e senha de acesso **SSH (usuário ROOT)**.
   + II. Definição dos 02 (dois) subdomínios para a aplicação (Ex: *app.dominio.com* para frontend e *api.dominio.com* para backend), já com os apontamentos DNS (Tipo A) direcionados para o IP da servidor em nuvem.
   + III. E-mail de cadastro na Prismabot e número de WhatsApp para validação.
@@ -200,6 +209,8 @@ Para garantir a performance, segurança e estabilidade do Sistema Prismabot, o C
 
 ### 6. PLANOS, PAGAMENTO, RENOVAÇÃO E CANCELAMENTO
 
+[Seção intitulada “6. PLANOS, PAGAMENTO, RENOVAÇÃO E CANCELAMENTO”](#id-6.-planos-pagamento-renovacao-e-cancelamento)
+
 **6.1. Natureza da Contratação e Licença Anual:** A aquisição do Sistema Prismabot é realizada através da compra de uma Licença de Uso Anual, disponibilizada em diferentes categorias de Planos, conforme a finalidade de uso do Cliente.
 
 * **6.1.1.** O valor da licença corresponde a um pagamento único referente ao ciclo de 12 (doze) meses.
@@ -208,17 +219,15 @@ Para garantir a performance, segurança e estabilidade do Sistema Prismabot, o C
 **6.2. Escopo de Uso, Planos e Auditoria:** O limite de instâncias e os direitos comerciais de uso são estritamente determinados pela categoria do Plano adquirido pelo Cliente:
 
 * **6.2.1. Modalidades de Licenciamento:**
-
-  + **I. Plano "Uso Próprio" (Single-Tenant):** Concede o direito de ativação de apenas **01 (uma) instância (Tenant)** vinculada à chave de licença. Este plano é destinado exclusivamente à centralização e gestão do próprio negócio do Cliente, não havendo limites para a criação de usuários (atendentes) ou conexão de números telefônicos nesta mesma instância. **É expressamente vedada a cliente final, sublocação ou criação de contas para terceiros nesta modalidade.**
-  + **II. Plano "Para cliente final" (Multi-Tenant):** Concede o direito de criação e gestão de **múltiplas instâncias (Tenants)** de forma ilimitada. Este plano autoriza o Cliente a operar no modelo plataforma de atendimento e revender acessos (SaaS) para múltiplos clientes finais. Todas as instâncias criadas devem estar vinculadas a subdomínios de um mesmo domínio raiz de titularidade do Cliente (ex: *app1.cliente.com*, *app2.cliente.com*), validado pela chave de licença no momento da ativação.
-* **6.2.2. Intransferibilidade da Licença Matriz:** A licença (chave de ativação) é pessoal, intransferível e vinculada ao CPF/CNPJ do Cliente adquirente. Mesmo no Plano "Para cliente final", o Cliente comercializa apenas o *acesso (login)* aos seus Tenants, sendo expressamente vedado o compartilhamento ou repasse da chave de licença para ativação em servidores ou domínios raízes de terceiros.
-* **6.2.3. Auditoria e Penalidades:** A Prismabot reserva-se o direito de verificar o cumprimento destas cláusulas a qualquer momento, com base nos dados técnicos enviados pelo Sistema Prismabot (cláusula 9.3) e nas demais informações da licença. A constatação de uso indevido (a exemplo de um Cliente do "Plano Uso Próprio" comercializando acessos a terceiros, ou ativações em domínios não autorizados) poderá acarretar a **suspensão da licença**, com os efeitos descritos na cláusula 8.5, e a cobrança proporcional à diferença de plano ou licenças extras utilizadas irregularmente.
+  + **I. Plano “Uso Próprio” (Single-Tenant):** Concede o direito de ativação de apenas **01 (uma) instância (Tenant)** vinculada à chave de licença. Este plano é destinado exclusivamente à centralização e gestão do próprio negócio do Cliente, não havendo limites para a criação de usuários (atendentes) ou conexão de números telefônicos nesta mesma instância. **É expressamente vedada a cliente final, sublocação ou criação de contas para terceiros nesta modalidade.**
+  + **II. Plano “Para cliente final” (Multi-Tenant):** Concede o direito de criação e gestão de **múltiplas instâncias (Tenants)** de forma ilimitada. Este plano autoriza o Cliente a operar no modelo plataforma de atendimento e revender acessos (SaaS) para múltiplos clientes finais. Todas as instâncias criadas devem estar vinculadas a subdomínios de um mesmo domínio raiz de titularidade do Cliente (ex: *app1.cliente.com*, *app2.cliente.com*), validado pela chave de licença no momento da ativação.
+* **6.2.2. Intransferibilidade da Licença Matriz:** A licença (chave de ativação) é pessoal, intransferível e vinculada ao CPF/CNPJ do Cliente adquirente. Mesmo no Plano “Para cliente final”, o Cliente comercializa apenas o *acesso (login)* aos seus Tenants, sendo expressamente vedado o compartilhamento ou repasse da chave de licença para ativação em servidores ou domínios raízes de terceiros.
+* **6.2.3. Auditoria e Penalidades:** A Prismabot reserva-se o direito de verificar o cumprimento destas cláusulas a qualquer momento, com base nos dados técnicos enviados pelo Sistema Prismabot (cláusula 9.3) e nas demais informações da licença. A constatação de uso indevido (a exemplo de um Cliente do “Plano Uso Próprio” comercializando acessos a terceiros, ou ativações em domínios não autorizados) poderá acarretar a **suspensão da licença**, com os efeitos descritos na cláusula 8.5, e a cobrança proporcional à diferença de plano ou licenças extras utilizadas irregularmente.
 * **6.2.4. Condições Especiais (Multi-domínio):** A critério exclusivo da Prismabot, poderão ser comercializadas licenças especiais ou oferecidos bônus promocionais que permitam a ativação em múltiplos domínios raízes dentro de uma mesma chave. Tais condições serão válidas apenas se expressamente descritas na oferta ou fatura correspondente.
 
 **6.3. Renovação da Licença:** A licença possui validade de 1 ano a contar da data da compra. Para garantir a continuidade do uso, o Cliente deverá renovar a licença ao final do ciclo.
 
 * **6.3.1. Renovação Automática (Assinatura):** O Cliente poderá optar, no momento da compra ou através do painel de controle, pela ativação da Renovação Automática. Neste modelo, a cobrança da nova anuidade será realizada automaticamente no método de pagamento cadastrado, garantindo a continuidade do serviço sem interrupções.
-
   + I. O Cliente pode desativar a renovação automática a qualquer momento antes da data de cobrança, sem penalidades, retornando ao modelo de renovação manual.
 * **6.3.2. Antecipação de Renovação:** O Cliente poderá, a seu critério, antecipar a renovação da licença antes do vencimento. Neste caso, o novo período de 12 meses será acrescido à data final da licença vigente (somando-se ao prazo restante), limitado a um acúmulo máximo de 24 (vinte e quatro) meses de validade total da chave de licença.
 * **6.3.3. Bloqueio por Falta de Renovação:** Caso não ocorra a renovação (manual ou automática) até a data de vencimento, a licença será desativada automaticamente no final do ciclo anual e o Sistema Prismabot entrará no modo de recuperação (cláusula 8.5): **o painel administrativo e as APIs ficam indisponíveis e o funcionamento de conexões, automações e integrações pode ser interrompido**, até que a regularização financeira seja efetuada. Na mesma ocasião, o acesso ao portal de suporte é desativado.
@@ -232,7 +241,7 @@ Para garantir a performance, segurança e estabilidade do Sistema Prismabot, o C
 **6.5. Reajuste de Preços e Proteção de Valor:** A Prismabot reserva-se o direito de reajustar o valor da licença para novos licenciamentos ou renovações, visando preservar o equilíbrio econômico do serviço frente a variações de mercado, inflação ou custos operacionais.
 
 * **6.5.1. Aviso Prévio:** Para Clientes com licença ativa, eventuais reajustes serão aplicados somente na data da próxima renovação. A Prismabot compromete-se a comunicar qualquer alteração de preço com antecedência mínima via e-mail ou painel administrativo.
-* **6.5.2. Travamento de Preço (Price Lock):** O Cliente tem a opção de garantir o valor da tabela atual e proteger-se de futuros reajustes. Para isso, basta realizar a antecipação da renovação (conforme regras do item 6.3.2), o que permite "travar" o preço vigente pelo período contratado, até o limite máximo de 24 (vinte e quatro) meses acumulados.
+* **6.5.2. Travamento de Preço (Price Lock):** O Cliente tem a opção de garantir o valor da tabela atual e proteger-se de futuros reajustes. Para isso, basta realizar a antecipação da renovação (conforme regras do item 6.3.2), o que permite “travar” o preço vigente pelo período contratado, até o limite máximo de 24 (vinte e quatro) meses acumulados.
 
 **6.6. Custos Variáveis de Terceiros:** Os valores cobrados pela Prismabot referem-se exclusivamente à licença de software. Custos variáveis decorrentes de serviços de terceiros integrados à plataforma são de responsabilidade exclusiva do Cliente e podem sofrer alterações alheias à vontade da Prismabot, tais como:
 
@@ -248,9 +257,11 @@ Para garantir a performance, segurança e estabilidade do Sistema Prismabot, o C
 
 ### 7. POLÍTICA DE SUPORTE TÉCNICO E SLA
 
+[Seção intitulada “7. POLÍTICA DE SUPORTE TÉCNICO E SLA”](#id-7.-politica-de-suporte-tecnico-e-sla)
+
 Este capítulo define o escopo, canais, horários e procedimentos para o acionamento do suporte técnico.
 
-**7.1. Canais e Horários:** O único canal oficial para solicitação de suporte técnico é o nosso portal de suporte (tickets). Contestações de suspensão e pedidos de revisão de decisões automatizadas também podem ser feitos pelo e-mail **suporte@zdg.com.br** (cláusulas 8.5.5 e 8.6).
+**7.1. Canais e Horários:** O único canal oficial para solicitação de suporte técnico é o nosso portal de suporte (tickets). Contestações de suspensão e pedidos de revisão de decisões automatizadas também podem ser feitos pelo e-mail **[[email protected]](/cdn-cgi/l/email-protection#4e3d3b3e213c3a2b0e342a29602d2123602c3c)** (cláusulas 8.5.5 e 8.6).
 
 * **Horário de Atendimento:** De Segunda a Sexta-feira, das **08h às 18h** (Horário de Brasília), exceto feriados nacionais.
 
@@ -272,6 +283,8 @@ Este capítulo define o escopo, canais, horários e procedimentos para o acionam
 * VI. Suporte a ambientes locais e redes restritivas: Diagnóstico de problemas de conexão decorrentes de instalações em infraestrutura local (*Localhost*, servidores físicos on-premise, máquinas virtuais em PCs pessoais), bem como dificuldades relacionadas a redes sem IP público dedicado (CGNAT), túneis de conexão (Ngrok, Cloudflare Tunnel), *proxies* reversos customizados ou *firewalls* de borda corporativos que divirjam do ambiente padrão homologado (servidor em nuvem Cloud com IP Público).
 
 ### 8. OBRIGAÇÕES, RESPONSABILIDADES E LIMITAÇÕES
+
+[Seção intitulada “8. OBRIGAÇÕES, RESPONSABILIDADES E LIMITAÇÕES”](#id-8.-obrigacoes-responsabilidades-e-limitacoes)
 
 **8.1. Obrigações da Prismabot:** Fornecer os arquivos de instalação, realizar o setup inicial, liberar atualizações (updates) de correção/segurança, manter os Serviços Centrais (cláusula 3.7) e prestar suporte técnico limitado ao funcionamento do software (bugs e dúvidas operacionais).
 
@@ -298,7 +311,7 @@ Este capítulo define o escopo, canais, horários e procedimentos para o acionam
 * **8.5.2.** No modo de recuperação, o painel administrativo e as APIs ficam indisponíveis, com exceção da tela de regularização da licença, do acesso do Super Admin para cadastrar a chave, da página em que destinatários de e-mails enviados pelo Sistema Prismabot pedem o descadastro, dos arquivos públicos (como mídias e identidade visual) e das verificações técnicas de funcionamento. O funcionamento de canais, automações e integrações pode ser interrompido. O Sistema Prismabot sai do modo de recuperação automaticamente em até cerca de 10 (dez) minutos depois que a licença volta a ser validada, ou antes, pela tela de regularização.
 * **8.5.3.** Se o Sistema Prismabot detectar alteração dos seus arquivos, remoção ou contorno dos mecanismos de validação, ou tentativa de examiná-lo em funcionamento com ferramentas de depuração, ele se encerra automaticamente e, em regra, envia alerta de segurança à Prismabot (cláusula 9.1.2).
 * **8.5.4.** A Prismabot poderá suspender a licença manualmente em caso de pirataria, fraude, abuso, violação da cláusula 5.3, alíneas d) e e), ou risco à infraestrutura compartilhada (Anexo I), comunicando o Cliente pelo e-mail da licença.
-* **8.5.5.** O Cliente pode contestar a suspensão pelo portal de suporte ou pelo e-mail **suporte@zdg.com.br**, este último obrigatório quando o acesso ao portal estiver desativado. A contestação é analisada por uma pessoa da equipe da Prismabot, que responderá em até 15 (quinze) dias (cláusula 8.6).
+* **8.5.5.** O Cliente pode contestar a suspensão pelo portal de suporte ou pelo e-mail **[[email protected]](/cdn-cgi/l/email-protection#0675737669747263467c62612865696b286474)**, este último obrigatório quando o acesso ao portal estiver desativado. A contestação é analisada por uma pessoa da equipe da Prismabot, que responderá em até 15 (quinze) dias (cláusula 8.6).
 
 **8.6. Decisões Automatizadas e Revisão:** O Sistema Prismabot e os Serviços Centrais tomam decisões automatizadas que afetam o Cliente:
 
@@ -317,9 +330,11 @@ Este capítulo define o escopo, canais, horários e procedimentos para o acionam
 * (m) indisponibilidade da central de ajuda com a marca do Cliente enquanto a licença estiver vencida, cancelada ou bloqueada, e retirada do domínio da central quando ele deixa de apontar para a licença ou passa a outra licença (cláusulas 5.8.2 e 5.8.3);
 * (n) descarte de eventos sem assinatura digital válida (da Meta, na camada de conexão de canais, ou da Prismabot, no Sistema Prismabot), quando essa conferência estiver em modo de bloqueio (cláusula 10.4.2).
 
-O Cliente pode pedir a revisão de qualquer dessas decisões por uma pessoa da equipe da Prismabot, pelo portal de suporte ou pelo e-mail **suporte@zdg.com.br**, informando a licença e a medida contestada, nos termos do art. 20 da LGPD. A Prismabot responderá em até 15 (quinze) dias.
+O Cliente pode pedir a revisão de qualquer dessas decisões por uma pessoa da equipe da Prismabot, pelo portal de suporte ou pelo e-mail **[[email protected]](/cdn-cgi/l/email-protection#7f0c0a0f100d0b1a3f051b18511c1012511d0d)**, informando a licença e a medida contestada, nos termos do art. 20 da LGPD. A Prismabot responderá em até 15 (quinze) dias.
 
 ### 9. PROPRIEDADE INTELECTUAL
+
+[Seção intitulada “9. PROPRIEDADE INTELECTUAL”](#id-9.-propriedade-intelectual)
 
 **9.1. Titularidade da Prismabot:** O Sistema Prismabot, seu código-fonte, arquitetura de banco de dados, logotipos (da marca Prismabot), documentações, manuais e APIs são de propriedade intelectual exclusiva da Prismabot (Licenciante).
 
@@ -335,6 +350,8 @@ O Cliente pode pedir a revisão de qualquer dessas decisões por uma pessoa da e
 **9.3. Dados Técnicos e Auditoria:** Para validar a licença, proteger o Sistema Prismabot e a infraestrutura compartilhada, prestar suporte e acompanhar a compatibilidade das versões, o Sistema Prismabot troca com os Serviços Centrais os dados técnicos descritos no Aviso de Privacidade (item 3.3), entre eles: chave da licença; domínios e endereços da instalação e da servidor em nuvem, inclusive IP; versão do Sistema Prismabot e identificador da instalação; quantidade de empresas (Tenants) com canais e de canais por tipo e situação; identificadores e endereços de retorno dos canais registrados na camada de conexão de canais; números de WhatsApp conectados pela API oficial e seus indicadores de qualidade; resumo dos erros do Sistema Prismabot, em forma de contagem por ponto do programa e sem os valores da execução; e eventos de segurança. Os dados cadastrais da licença retornam à instalação que apresentar a chave. Esses dados não incluem mensagens, conversas nem dados dos contatos atendidos armazenados na servidor em nuvem. O envio integra o funcionamento da licença e não pode ser desativado (cláusula 9.1.2), exceto o resumo de erros, que o Cliente pode desligar na configuração do Sistema Prismabot.
 
 ### 10. PRIVACIDADE E PROTEÇÃO DE DADOS (LGPD)
+
+[Seção intitulada “10. PRIVACIDADE E PROTEÇÃO DE DADOS (LGPD)”](#id-10.-privacidade-e-protecao-de-dados-lgpd)
 
 **10.1. Papéis das Partes (Definição de Controlador e Operador):** Para fins da Lei Geral de Proteção de Dados (Lei nº 13.709/2018):
 
@@ -353,11 +370,13 @@ O Cliente pode pedir a revisão de qualquer dessas decisões por uma pessoa da e
 * **10.4.1.** A Prismabot atua como Operadora dos dados pessoais sob controle do Cliente, seguindo suas instruções, nas seguintes situações: (a) setup de instalação (cláusula 5.5); (b) acesso temporário para suporte (cláusula 10.2.2); (c) camada de conexão de canais (cláusula 10.4.2); (d) registros (logs) e credenciais da instalação obtidos pela Gestão de Servidores, quando utilizada pelo Cliente (cláusula 5.6); e (e) notificações do aplicativo móvel (cláusula 10.4.3).
 * **10.4.2. Camada de conexão de canais:** Nos canais conectados pelo App Tech Provider e nas integrações que utilizam endereço de retorno da Prismabot (como Mercado Livre, OLX, LinkedIn, TikTok, WooCommerce e Nuvemshop), os eventos enviados pelas plataformas passam pelos Serviços Centrais, e pela rede de distribuição (CDN) contratada pela Prismabot, antes de chegarem à servidor em nuvem. Esses eventos podem conter mensagens, identificação e nome de perfil de contatos, comentários, histórico de conversas, contatos do aplicativo WhatsApp Business e dados de pedidos. A Prismabot os repassa automaticamente, lê apenas os campos técnicos necessários ao roteamento, não os armazena e não os utiliza para nenhuma outra finalidade. A exceção é o registro de diagnóstico temporário, apagado em até 7 (sete) dias, usado para investigar falhas de entrega. Nos canais Meta, quando a servidor em nuvem está momentaneamente indisponível (fora do ar ou recusando conexões), a Prismabot mantém o evento apenas em memória e tenta entregá-lo de novo até 3 (três) vezes nos minutos seguintes, se a instalação recebeu eventos com sucesso na última hora; esgotadas essas tentativas, e nos demais casos em que a servidor em nuvem não recebe ou recusa o evento (inclusive por lentidão ou modo de recuperação do Sistema Prismabot), o evento não é armazenado nem reenviado pela Prismabot. Após 3 (três) falhas seguidas de conexão ou de prazo, a entrega para aquela instalação fica suspensa por 2 (dois) minutos; nos canais Meta, os eventos desse período entram nas novas tentativas e, nas demais integrações, são descartados. Nos canais Meta, a origem dos eventos é conferida pela assinatura digital da Meta, e cada evento repassado leva assinatura digital da Prismabot; quando um mesmo envio da Meta reúne eventos de contas diferentes, cada instalação recebe os eventos das contas registradas para ela, e os avisos sobre a conta do WhatsApp Business como um todo vão às instalações com número confirmado daquela conta (Aviso de Privacidade, item 3.4). O parâmetro de retorno das conexões feitas pela camada carrega a chave de licença e o endereço da instalação, conforme o Aviso de Privacidade. O Cliente que preferir que os eventos da Meta sigam diretamente para a servidor em nuvem pode usar App Próprio.
 * **10.4.3. Notificações do aplicativo móvel:** As notificações do aplicativo móvel do Sistema Prismabot são enviadas pelo Firebase Cloud Messaging (Google), em projeto da Prismabot. Elas podem conter o nome do contato e a prévia da mensagem recebida. A prévia vem ativada por padrão e pode ser desativada nas configurações da empresa no Sistema Prismabot. No aplicativo com a marca do Cliente, as notificações saem pelo projeto do Firebase do próprio Cliente, e a Prismabot não participa do envio (cláusula 5.9.3).
-* **10.4.4. Suboperadores:** O Cliente autoriza a Prismabot a utilizar, nessas situações, os suboperadores indicados nominalmente no Aviso de Privacidade: provedores de infraestrutura, rede de distribuição (CDN) e serviços do Google, inclusive com processamento fora do Brasil, conforme o capítulo "Transferência internacional de dados" daquele Aviso. A Prismabot atualizará essa relação no Aviso de Privacidade antes de passar a utilizar novo suboperador nessas situações.
+* **10.4.4. Suboperadores:** O Cliente autoriza a Prismabot a utilizar, nessas situações, os suboperadores indicados nominalmente no Aviso de Privacidade: provedores de infraestrutura, rede de distribuição (CDN) e serviços do Google, inclusive com processamento fora do Brasil, conforme o capítulo “Transferência internacional de dados” daquele Aviso. A Prismabot atualizará essa relação no Aviso de Privacidade antes de passar a utilizar novo suboperador nessas situações.
 * **10.4.5. Obrigações do Cliente:** Cabe ao Cliente: (a) informar em seu aviso de privacidade o uso de operadores de tecnologia no atendimento, entre eles a licenciante do Sistema Prismabot, que pode ser identificada apenas pela razão social, e os suboperadores aplicáveis; (b) garantir base legal para o tratamento dos dados de seus contatos, inclusive quando trafegarem pelos Serviços Centrais; e (c) configurar a prévia das notificações conforme sua política de privacidade.
 * **10.4.6. Incidentes:** A Prismabot comunicará ao Cliente, sem demora injustificada e, sempre que possível, em até 2 (dois) dias úteis contados do conhecimento, incidente de segurança que afete dados tratados como Operadora, com as informações disponíveis, para que o Cliente cumpra as obrigações de Controlador.
 
 ### 11. DISPOSIÇÕES GERAIS
+
+[Seção intitulada “11. DISPOSIÇÕES GERAIS”](#id-11.-disposicoes-gerais)
 
 A Prismabot informa que poderá, a qualquer momento, unilateralmente, modificar/atualizar estes Termos e Condições de Uso. Caso isso aconteça, o Cliente com licença vigente será notificado pelo e-mail da licença, e a versão atualizada valerá a partir de sua publicação, ressalvada a antecedência prevista no item 12 do Anexo I. A continuidade de acesso ou utilização do Sistema Prismabot pelo Cliente e por seus Usuários, depois da divulgação, confirmará a aceitação e vigência dos novos Termos e Condições de Uso.
 
@@ -375,11 +394,15 @@ A Prismabot informa que poderá, a qualquer momento, unilateralmente, modificar/
 
 ### 12. FORO E LEGISLAÇÃO APLICÁVEL
 
+[Seção intitulada “12. FORO E LEGISLAÇÃO APLICÁVEL”](#id-12.-foro-e-legislacao-aplicavel)
+
 **12.1.** Este contrato é regido pelas leis da República Federativa do Brasil, em especial pelo Código Civil e pelas Leis de Propriedade Intelectual e Software.
 
 **12.2.** Fica eleito o foro da Comarca de **Alfenas - MG** como o único competente para dirimir quaisquer dúvidas ou litígios oriundos deste contrato, com renúncia expressa a qualquer outro, por mais privilegiado que seja ou venha a ser.
 
 ### ANEXO I - POLÍTICA DE USO DO APP TECH PROVIDER
+
+[Seção intitulada “ANEXO I - POLÍTICA DE USO DO APP TECH PROVIDER”](#anexo-i-politica-de-uso-do-app-tech-provider)
 
 Este Anexo integra os Termos e se aplica aos canais Meta (WhatsApp Business Platform, Facebook Messenger e Instagram) conectados pelo App Tech Provider. **Canais conectados por App Próprio não estão sujeitos a este Anexo.**
 
@@ -406,63 +429,24 @@ Este Anexo integra os Termos e se aplica aos canais Meta (WhatsApp Business Plat
 
 Conforme o score, a licença é classificada em quatro faixas, com alertas enviados ao e-mail da licença:
 
-Faixa
-
-Score
-
-Alertas
-
-Saudável
-
-90 a 100
-
--
-
-Atenção
-
-70 a 89
-
-a cada 7 (sete) dias
-
-Alerta
-
-40 a 69
-
-a cada 3 (três) dias
-
-Crítica
-
-abaixo de 40
-
-diariamente, até o bloqueio automático
+| Faixa | Score | Alertas |
+| --- | --- | --- |
+| Saudável | 90 a 100 | - |
+| Atenção | 70 a 89 | a cada 7 (sete) dias |
+| Alerta | 40 a 69 | a cada 3 (três) dias |
+| Crítica | abaixo de 40 | diariamente, até o bloqueio automático |
 
 Os alertas também são enviados sempre que a licença passar para uma faixa pior. O Cliente não pode desativá-los; eles ficam suspensos apenas enquanto vigorar a suspensão do item 7.3.
 
 **5. Bloqueio automático de novas conexões.** Se a licença estiver na faixa Crítica com um dos gatilhos abaixo, a Prismabot bloqueia automaticamente a conexão de **novos** canais Meta pelo App Tech Provider sob aquela licença quando o tempo contínuo da licença na faixa Crítica atingir o prazo indicado. O prazo é contado da entrada da licença na faixa Crítica, ainda que o gatilho tenha surgido depois; nesse caso, o bloqueio pode ser aplicado assim que o gatilho aparecer.
 
-Gatilho
-
-Tempo contínuo na faixa Crítica até o bloqueio
-
-3 (três) ou mais números com qualidade YELLOW
-
-3 (três) dias
-
-3 (três) ou mais números com qualidade RED
-
-3 (três) dias
-
-Qualquer número restrito pela Meta
-
-1 (um) dia
-
-Qualquer número banido pela Meta
-
-1 (um) dia
-
-Conta rejeitada na revisão da Meta
-
-1 (um) dia
+| Gatilho | Tempo contínuo na faixa Crítica até o bloqueio |
+| --- | --- |
+| 3 (três) ou mais números com qualidade YELLOW | 3 (três) dias |
+| 3 (três) ou mais números com qualidade RED | 3 (três) dias |
+| Qualquer número restrito pela Meta | 1 (um) dia |
+| Qualquer número banido pela Meta | 1 (um) dia |
+| Conta rejeitada na revisão da Meta | 1 (um) dia |
 
 A faixa Crítica sem nenhum desses gatilhos gera apenas alertas. O bloqueio é aplicado na janela de conexão do App Tech Provider e impede também a reconexão de canais feita por ela, mas não desconecta os canais já conectados, que seguem sujeitos ao item 6.
 
@@ -490,10 +474,34 @@ Os prazos deste item são contados da última alteração registrada nos indicad
 
 **12. Alteração de parâmetros.** A Prismabot poderá alterar os parâmetros deste Anexo (pontuação, faixas, gatilhos e prazos) mediante comunicação ao Cliente com antecedência mínima de 15 (quinze) dias, exceto em emergência operacional para preservação do App Tech Provider.
 
-**13. Revisão.** O Cliente pode pedir a revisão de qualquer medida deste Anexo nos termos da cláusula 8.6.
+**13. Revisão.** O Cliente pode pedir a revisão de qualquer medida deste Anexo nos termos da cláusula 8.6.](/diretrizes-e-politicas/pre-requisitos-de-instalacao-e-utilizacao)
 
-[AnteriorPolítica de Suporte Técnico](/diretrizes-e-politicas/politica-de-suporte-tecnico)[PróximoAviso de Privacidade](/diretrizes-e-politicas/aviso-de-privacidade)
+Esta página ajudou?
 
-Atualizado há 2 meses
+SimNão
 
-Isto foi útil?
+O que faltou nesta página? (opcional)
+
+Não envie senhas nem dados de acesso. Para um problema no seu sistema, abra um chamado em suporte.zdg.com.br.
+
+Enviar
+
+Obrigado pelo retorno.
+
+Não resolveu? [Abra um chamado no suporte](https://prismatelecomservicos.com/ rel=) e conte o que você tentou.
+
+Perguntar à IA
+
+## Perguntar à IA
+
+Nova conversa
+
+Pergunte sobre instalação, configuração ou uso do Prismabot. A resposta vem dos artigos desta central, com o link de cada um.
+
+* Como atualizo o Prismabot para a versão nova?
+* Como conectar o WhatsApp pela API Oficial?
+* Como criar um chatbot com menu de departamentos?
+
+Respostas geradas por IA a partir dos artigos da central. Confira no artigo citado. Não envie senhas nem dados de acesso.
+
+![]()

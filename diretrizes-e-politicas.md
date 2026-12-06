@@ -1,12 +1,13 @@
-Copiar
-
-Nesta página
-
 # Diretrizes e Políticas
 
-Termos de uso, política de suporte, privacidade, segurança e pré-requisitos: leia antes de instalar ou colocar o Prismabot em produção.
+Copiar página
 
-A seção "Diretrizes da Plataforma" reúne os documentos fundamentais que definem a relação técnica, operacional e legal para o uso do software Prismabot.
+**Copiar como Markdown**Para colar no seu assistente de IA**Ver como Markdown**A versão em texto que as IAs leem**Abrir no ChatGPT**Fazer perguntas sobre esta página**Abrir no Claude**Fazer perguntas sobre esta página
+
+* Para Superadmin
+* Atualizado em 29/10/2026
+
+A seção “Diretrizes da Plataforma” reúne os documentos fundamentais que definem a relação técnica, operacional e legal para o uso do software Prismabot.
 
 **A leitura destes artigos é recomendada para todos, pois eles estabelecem as bases de responsabilidades, requisitos e políticas que garantem o bom funcionamento e a segurança da sua instalação.**
 
@@ -18,8 +19,32 @@ Nesta seção você encontrará os seguintes artigos:
 * [Manutenção e Segurança](/diretrizes-e-politicas/manutencao-e-seguranca)
 * [Aviso de Privacidade](/diretrizes-e-politicas/aviso-de-privacidade)
 
-[AnteriorComo funciona a cliente final do Prismabot (plataforma de atendimento)](/como-funciona-o-z-pro/artigo-usando-o-plataforma de atendimento-para-varios-clientes)[PróximoPré-requisitos de instalação e utilização](/diretrizes-e-politicas/pre-requisitos-de-instalacao-e-utilizacao)
+Esta página ajudou?
 
-Atualizado há 8 meses
+SimNão
 
-Isto foi útil?
+O que faltou nesta página? (opcional)
+
+Não envie senhas nem dados de acesso. Para um problema no seu sistema, abra um chamado em suporte.zdg.com.br.
+
+Enviar
+
+Obrigado pelo retorno.
+
+Não resolveu? [Abra um chamado no suporte](https://prismatelecomservicos.com/ rel=) e conte o que você tentou.
+
+Perguntar à IA
+
+## Perguntar à IA
+
+Nova conversa
+
+Pergunte sobre instalação, configuração ou uso do Prismabot. A resposta vem dos artigos desta central, com o link de cada um.
+
+* Como atualizo o Prismabot para a versão nova?
+* Como conectar o WhatsApp pela API Oficial?
+* Como criar um chatbot com menu de departamentos?
+
+Respostas geradas por IA a partir dos artigos da central. Confira no artigo citado. Não envie senhas nem dados de acesso.
+
+![]()

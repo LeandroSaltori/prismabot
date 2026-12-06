@@ -1,20 +1,23 @@
-Copiar
-
-Nesta página
-
-1. [Ferramentas do atendimento](/ferramentas-do-atendimento/home-e-dashboard)
+Atender
 
 # Atendimento
 
-Ferramentas de atendimento do Prismabot: tela de conversas, filtros de tickets, chat interno entre agentes e gerenciamento de contatos.
+Copiar página
+
+**Copiar como Markdown**Para colar no seu assistente de IA**Ver como Markdown**A versão em texto que as IAs leem**Abrir no ChatGPT**Fazer perguntas sobre esta página**Abrir no Claude**Fazer perguntas sobre esta página
+
+* Para Atendente · Admin
+* Atualizado em 29/10/2026
 
 A seção de **Atendimento** reúne todas as ferramentas que a equipe utiliza no dia a dia de relacionamento com o cliente: a tela principal de conversas, a comunicação interna entre agentes e o gerenciamento da base de contatos.
 
-![](../.gitbook/assets/img_9101920.png)
+![](../.gitbook/assets/img_1246463.png)
 
 ---
 
 ### [Tela de Atendimento](/ferramentas-do-atendimento/atendimento/tela-de-atendimento)
+
+[Seção intitulada “Tela de Atendimento”](#tela-de-atendimento)
 
 A central de operações da equipe. É aqui que os atendentes gerenciam todas as conversas ativas com os clientes, organizadas por filas, canais e status. A seção cobre todas as áreas funcionais da interface:
 
@@ -30,18 +33,52 @@ A central de operações da equipe. É aqui que os atendentes gerenciam todas as
 
 ### [Chat Privado](/ferramentas-do-atendimento/atendimento/chat-privado)
 
+[Seção intitulada “Chat Privado”](#chat-privado)
+
 Ferramenta de comunicação interna entre agentes e equipes sem sair da plataforma. Permite troca de mensagens, arquivos, mensagens de voz e chamadas de áudio e vídeo entre atendentes — sem expor nada ao cliente final.
 
 ---
 
-### 
+### [Contatos](https://app.gitbook.com/o/XmOvPHZb22vcKZauoRE6/s/M5B652UsmGn3Q7h9Du1t/)
+
+[Seção intitulada “Contatos”](#contatos)
 
 Diretório central de clientes da plataforma, que funciona como um CRM integrado. Permite criar, importar, segmentar e gerenciar toda a base de contatos por etiquetas, carteiras e campos personalizados — e iniciar atendimentos diretamente a partir da lista.
 
 ---
 
-[AnteriorBarra de ferramenta geral](/ferramentas-do-atendimento/home-e-dashboard/barra-de-ferramenta-geral)[PróximoTela de Atendimento](/ferramentas-do-atendimento/atendimento/tela-de-atendimento)
+Esta página ajudou?
 
-Atualizado há 5 meses
+SimNão
 
-Isto foi útil?
+O que faltou nesta página? (opcional)
+
+Não envie senhas nem dados de acesso. Para um problema no seu sistema, abra um chamado em suporte.zdg.com.br.
+
+Enviar
+
+Obrigado pelo retorno.
+
+Não resolveu? [Abra um chamado no suporte](https://prismatelecomservicos.com/ rel=) e conte o que você tentou.
+
+## Documentação complementar
+
+* [Tela de Atendimento→](/ferramentas-do-atendimento/atendimento/tela-de-atendimento)
+* [Menu dos atendimentos→](/ferramentas-do-atendimento/atendimento/tela-de-atendimento/menu-dos-atendimentos)
+* [Barra de Mensagem→](/ferramentas-do-atendimento/atendimento/tela-de-atendimento/barra-de-mensagem)
+* [Acesso Rápido - Atendimento→](/ferramentas-do-atendimento/atendimento/tela-de-atendimento/acesso-rapido-atendimento)
+Perguntar à IA
+
+## Perguntar à IA
+
+Nova conversa
+
+Pergunte sobre instalação, configuração ou uso do Prismabot. A resposta vem dos artigos desta central, com o link de cada um.
+
+* Como atualizo o Prismabot para a versão nova?
+* Como conectar o WhatsApp pela API Oficial?
+* Como criar um chatbot com menu de departamentos?
+
+Respostas geradas por IA a partir dos artigos da central. Confira no artigo citado. Não envie senhas nem dados de acesso.
+
+![]()

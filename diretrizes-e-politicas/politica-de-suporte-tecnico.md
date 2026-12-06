@@ -1,26 +1,32 @@
-Copiar
-
-Nesta página
-
-1. [Diretrizes e Políticas](/diretrizes-e-politicas)
-
 # Política de Suporte Técnico
 
-O que está incluso no suporte Prismabot: canais de atendimento, horários, SLA, escopo técnico e o que não é coberto pelo suporte.
+Copiar página
+
+**Copiar como Markdown**Para colar no seu assistente de IA**Ver como Markdown**A versão em texto que as IAs leem**Abrir no ChatGPT**Fazer perguntas sobre esta página**Abrir no Claude**Fazer perguntas sobre esta página
+
+* Para Superadmin
+* Atualizado em 29/10/2026
 
 ### Canais de Atendimento
 
-O único canal oficial para solicitação de suporte técnico é o nosso portal de tickets: [https://prismatelecomservicos.com/ aria-hidden="true" class="gb-icon ml-0.5 inline size-3 links-accent:text-tint-subtle" fill="currentColor" style="overflow:visible" viewbox="0 0 384 512">](https://prismatelecomservicos.com/ rel=)
+[Seção intitulada “Canais de Atendimento”](#canais-de-atendimento)
 
-### Horário de Atendimento
+O único canal oficial para solicitação de suporte técnico é o nosso portal de tickets: [### Horário de Atendimento
+
+[Seção intitulada “Horário de Atendimento”](#horario-de-atendimento)](https://prismatelecomservicos.com/
+<div class=)
 
 A equipe de suporte opera de **Segunda a Sexta-feira, das 8h às 18h (Horário de Brasília)**, exceto em feriados.
 
 ### Prazo de Resposta (SLA)
 
+[Seção intitulada “Prazo de Resposta (SLA)”](#prazo-de-resposta-sla)
+
 Nosso prazo máximo para resposta a um novo chamado é de até **03 dias úteis**, contados a partir da data de abertura do ticket.
 
 ### Escopo do Suporte (O que está incluso)
+
+[Seção intitulada “Escopo do Suporte (O que está incluso)”](#escopo-do-suporte-o-que-esta-incluso)
 
 Nossa equipe de suporte está preparada para auxiliar com:
 
@@ -29,6 +35,8 @@ Nossa equipe de suporte está preparada para auxiliar com:
 * Auxílio via helpdesk em configurações relacionadas às funcionalidades nativas do Prismabot.
 
 #### Fora do Escopo do Suporte (O que não está incluso)
+
+[Seção intitulada “Fora do Escopo do Suporte (O que não está incluso)”](#fora-do-escopo-do-suporte-o-que-nao-esta-incluso)
 
 Para garantir o foco e a qualidade do nosso atendimento, os seguintes itens não são cobertos pelo suporte técnico:
 
@@ -66,13 +74,39 @@ O Prismabot oferece integração com diversas ferramentas externas, mas o funcio
 
 ### Procedimento e Regras de Atendimento
 
+[Seção intitulada “Procedimento e Regras de Atendimento”](#procedimento-e-regras-de-atendimento)
+
 1. **Acesso ao Portal:** Para abrir um chamado, acesse o portal Tomticket. Utilize o seu e-mail de compra da licença para acessar a plataforma.
 2. **Identificação do Cliente:** É mandatório que o e-mail utilizado no portal de suporte seja o mesmo da compra. Não altere este e-mail na plataforma, pois ele é o seu identificador como cliente ativo.
 3. **Envio de Anexos:** Ao descrever sua dúvida, seja claro e forneça o máximo de detalhes. Anexos no formato de vídeo são aceitos, com duração máxima de 30 segundos por vídeo e limite de 1 vídeo por interação no ticket.
 4. **Encerramento por Inatividade:** Chamados que permanecerem sem resposta por parte do cliente por mais de 72 horas serão encerrados automaticamente pelo sistema.
 
-[AnteriorPré-requisitos de instalação e utilização](/diretrizes-e-politicas/pre-requisitos-de-instalacao-e-utilizacao)[PróximoTermos e Condições Gerais de Uso e Licenciamento](/diretrizes-e-politicas/termos-e-condicoes-gerais-de-uso-e-licenciamento)
+Esta página ajudou?
 
-Atualizado há 5 meses
+SimNão
 
-Isto foi útil?
+O que faltou nesta página? (opcional)
+
+Não envie senhas nem dados de acesso. Para um problema no seu sistema, abra um chamado em suporte.zdg.com.br.
+
+Enviar
+
+Obrigado pelo retorno.
+
+Não resolveu? [Abra um chamado no suporte](https://prismatelecomservicos.com/ rel=) e conte o que você tentou.
+
+Perguntar à IA
+
+## Perguntar à IA
+
+Nova conversa
+
+Pergunte sobre instalação, configuração ou uso do Prismabot. A resposta vem dos artigos desta central, com o link de cada um.
+
+* Como atualizo o Prismabot para a versão nova?
+* Como conectar o WhatsApp pela API Oficial?
+* Como criar um chatbot com menu de departamentos?
+
+Respostas geradas por IA a partir dos artigos da central. Confira no artigo citado. Não envie senhas nem dados de acesso.
+
+![]()

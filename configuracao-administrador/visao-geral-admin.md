@@ -1,10 +1,13 @@
-Copiar
-
-Nesta página
-
-1. [Configuração Administrador](/configuracao-administrador/visao-geral-admin)
+Configurar a empresa
 
 # Visão geral Admin
+
+Copiar página
+
+**Copiar como Markdown**Para colar no seu assistente de IA**Ver como Markdown**A versão em texto que as IAs leem**Abrir no ChatGPT**Fazer perguntas sobre esta página**Abrir no Claude**Fazer perguntas sobre esta página
+
+* Para Admin
+* Atualizado em 29/10/2026
 
 O **Painel Admin** é a interface utilizada pelos gestores e colaboradores de uma empresa que utiliza o Prismabot. Ele é segmentado para permitir tanto a operação diária quanto a configuração estratégica do negócio.
 
@@ -12,22 +15,29 @@ O **Painel Admin** é a interface utilizada pelos gestores e colaboradores de um
 
 ### Entendendo os Níveis de Acesso
 
+[Seção intitulada “Entendendo os Níveis de Acesso”](#entendendo-os-niveis-de-acesso)
+
 Para garantir a segurança dos dados e a organização da equipe, o painel do Tenant é dividido em três níveis hierárquicos de permissão:
 
 #### 1. Administrador (Gestor)
+
+[Seção intitulada “1. Administrador (Gestor)”](#id-1.-administrador-gestor)
 
 * **Função:** Responsável pela configuração estratégica da conta.
 * **Permissões:** Tem acesso total e irrestrito a todos os menus e configurações. É o único que pode conectar canais (WhatsApp), gerenciar assinaturas e alterar configurações de API e Webhooks.
 
 #### 2. Supervisor
 
+[Seção intitulada “2. Supervisor”](#id-2.-supervisor)
+
 * **Função:** Perfil intermediário focado na gestão de pessoas e análise de métricas, sem poder alterar configurações estruturais críticas (como desconectar canais ou apagar a conta).
 * **Regra de Visualização de Tickets:**
-
   + **Padrão:** O Supervisor visualiza todos os tickets e atendimentos (semelhante ao Admin).
-  + **Restrito:** Existe uma configuração específica em Configurações > Geral chamada **"Remover privilégios de visualização do supervisor"**. Se ativada, o supervisor passa a ver apenas os tickets vinculados a ele ou à sua fila, comportando-se como um usuário comum neste aspecto.
+  + **Restrito:** Existe uma configuração específica em Configurações > Geral chamada **“Remover privilégios de visualização do supervisor”**. Se ativada, o supervisor passa a ver apenas os tickets vinculados a ele ou à sua fila, comportando-se como um usuário comum neste aspecto.
 
 #### 3. Usuário (Atendente)
+
+[Seção intitulada “3. Usuário (Atendente)”](#id-3.-usuario-atendente)
 
 * **Função:** Focado exclusivamente na operação de atendimento.
 * **Permissões:** Acesso restrito aos menus operacionais. Não visualiza relatórios gerenciais, configurações de sistema ou gestão de outros usuários.
@@ -36,25 +46,26 @@ Para garantir a segurança dos dados e a organização da equipe, o painel do Te
 
 ### Estrutura de Menus
 
+[Seção intitulada “Estrutura de Menus”](#estrutura-de-menus)
+
 O sistema Prismabot organiza as funcionalidades em oito menus principais. A visibilidade destes menus varia de acordo com o nível de acesso.
 
-![](../.gitbook/assets/img_5694204.png)
+![](../.gitbook/assets/img_5756800.png)
 
 #### 1. Menus Operacionais (Visíveis para Todos)
+
+[Seção intitulada “1. Menus Operacionais (Visíveis para Todos)”](#id-1.-menus-operacionais-visiveis-para-todos)
 
 Estes menus são voltados para a execução do dia a dia.
 
 1. **Principal**
-
    * **Home:** Tela inicial de boas-vindas.
    * **Dashboard:** Indicadores e métricas em tempo real.
 2. **Atendimento**
-
    * **Atendimentos:** Central de chat e gestão de tickets.
    * **Chat Privado:** Comunicação interna entre membros da equipe.
    * **Contatos:** Lista e gestão de clientes.
 3. **Comunicação e Marketing**
-
    * **Campanhas:** Criação de ações de marketing.
    * **Envio em Massa:** Disparos de mensagens para listas.
    * **Galeria:** Armazenamento de arquivos de mídia.
@@ -62,30 +73,27 @@ Estes menus são voltados para a execução do dia a dia.
    * **Instagram / TikTok / YouTube:** Integrações com redes sociais.
    * **Mensagens Rápidas:** Atalhos para respostas padronizadas.
 4. **Gestão**
-
    * **Agenda:** Compromissos e lembretes.
    * **Funil / Kanban:** Visualização do processo de vendas ou processos internos.
    * **Tarefas:** Gestão de atividades pendentes.
 5. **Conta**
-
    * Informações do plano e perfil logado.
 
 #### 2. Menus Administrativos (Restritos)
 
+[Seção intitulada “2. Menus Administrativos (Restritos)”](#id-2.-menus-administrativos-restritos)
+
 Estes menus contêm configurações que alteram o comportamento do sistema. Por padrão, são visíveis apenas para **Admin** (e parcialmente para **Supervisor**, dependendo das permissões concedidas).
 
 1. **Administração**
-
    * Canais: Configuração de conexões (WhatsApp, etc).
    * Equipes: Organização de departamentos.
    * Usuários: Cadastro e permissões de colaboradores.
 2. **Automação**
-
    * **Agendamentos:** Mensagens programadas para envio futuro.
    * **Aniversários:** Automação de mensagens para datas comemorativas.
    * **Chat Flow:** Construtor de fluxos inteligentes de atendimento.
 3. **Gestão Comercial**
-
    * **Avaliações:** Feedback dos atendimentos realizados.
    * **Etiquetas:** Tags para organização de conversas.
    * **Fechamento:** Registro de conclusão de tickets.
@@ -93,15 +101,44 @@ Estes menus contêm configurações que alteram o comportamento do sistema. Por 
    * **Log de Ligações / Notas / Protocolos:** Registros históricos e auditoria.
    * **Relatórios:** Extração de dados gerenciais.
 4. **Configuração**
-
    * **API:** Chaves de integração para sistemas externos.
    * **Configurações:** Ajustes globais do sistema.
    * **Log de Auditoria:** Histórico de ações realizadas no painel.
 
 ---
 
-[AnteriorStorage S3](/configuracao-superadmin/sistema/sistema-dados-e-configuracao/storage-s3)[PróximoAdministração - Painel Admin](/configuracao-administrador/administracao-painel-admin)
+Esta página ajudou?
 
-Atualizado há 7 meses
+SimNão
 
-Isto foi útil?
+O que faltou nesta página? (opcional)
+
+Não envie senhas nem dados de acesso. Para um problema no seu sistema, abra um chamado em suporte.zdg.com.br.
+
+Enviar
+
+Obrigado pelo retorno.
+
+Não resolveu? [Abra um chamado no suporte](https://prismatelecomservicos.com/ rel=) e conte o que você tentou.
+
+## Documentação complementar
+
+* [Configuração Admin→](/configuracao-administrador/configuracao)
+* [Aplicativos→](/configuracao-administrador/configuracao/aplicativos)
+* [Configurações do painel→](/configuracao-administrador/configuracoes-painel-admin)
+* [Configurações Gerais→](/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais)
+Perguntar à IA
+
+## Perguntar à IA
+
+Nova conversa
+
+Pergunte sobre instalação, configuração ou uso do Prismabot. A resposta vem dos artigos desta central, com o link de cada um.
+
+* Como atualizo o Prismabot para a versão nova?
+* Como conectar o WhatsApp pela API Oficial?
+* Como criar um chatbot com menu de departamentos?
+
+Respostas geradas por IA a partir dos artigos da central. Confira no artigo citado. Não envie senhas nem dados de acesso.
+
+![]()
